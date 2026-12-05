@@ -5,3 +5,9 @@ mlruns/
 *.db
 .venv/
 *.zip
+# Runtime logs
+*.log
+
+# Python cache
+*.pyo
+/P08-deploy/
